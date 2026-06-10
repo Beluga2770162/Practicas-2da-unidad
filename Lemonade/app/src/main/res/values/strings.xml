@@ -1,0 +1,15 @@
+<resources>
+
+    <string name="app_name">Lemonade</string>
+
+    <string name="lemon_tree">Toca el árbol para recoger un limón</string>
+    <string name="lemon">Exprime el limón</string>
+    <string name="lemonade">Bebe la limonada</string>
+    <string name="restart">Toca para empezar de nuevo</string>
+
+    <string name="lemon_tree_content_description">Árbol de limón</string>
+    <string name="lemon_content_description">Limón para exprimir</string>
+    <string name="lemonade_content_description">Vaso de limonada</string>
+    <string name="restart_content_description">Vaso vacío</string>
+
+</resources>
